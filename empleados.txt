@@ -1,0 +1,4 @@
+Juan, Perez, 1001, 2300.0
+Pedro, Letor, 1002, 2000.0
+Horacio, Martinez, 1003, 1300.0
+Alberto, Ronda, 1004, 4300.0
